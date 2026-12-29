@@ -1,0 +1,195 @@
+{
+  "description": "Źródła ilustracji i przykładowych parametrów katalogowych konstrukcji montażowych. Wartości nie są uniwersalnym dopuszczeniem projektowym. Cztery wcześniejsze ilustracje pozostawiono bez zmian.",
+  "sources": {
+    "balastowa-uchwyty-dlugi.webp": {
+      "type": "Balastowa na uchwytach",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/07_KK_KONSTRUKCJA_BALASTOWA_NA_UCHWYTACH_MONTAZ_DLUGI_BOK_MODULU.pdf"
+    },
+    "balastowa-uchwyty-krotki.webp": {
+      "type": "Balastowa na uchwytach",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/08_KK_KONSTRUKCJA_BALASTOWA_NA_UCHWYTACH_MONTAZ_KROTKI_BOK_MODULU.pdf"
+    },
+    "balastowa-uchwyty-wz-dlugi.webp": {
+      "type": "Balastowa na uchwytach – wschód–zachód",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/09_KK_KONSTRUKCJA_BALASTOWA_NA_UCHWYTACH_WSCHOD_ZACHOD_MONTAZ_DLUGI_BOK_MODULU.pdf"
+    },
+    "balastowa-uchwyty-wz-krotki.webp": {
+      "type": "Balastowa na uchwytach – wschód–zachód",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/10_KK_KONSTRUKCJA_BALASTOWA_NA_UCHWYTACH_WSCHOD_ZACHOD_MONTAZ_KROTKI_BOK_MODULU.pdf"
+    },
+    "zgrzewana-trojkaty-dlugi.webp": {
+      "type": "Zgrzewana na trójkątach składanych",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/25_KK_KONSTRUKCJA_ZGRZEWANA_NA_TROJKATACH_SKLADANYCH_HD.pdf"
+    },
+    "zgrzewana-trojkaty-krotki.webp": {
+      "type": "Zgrzewana na trójkątach składanych",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/18_KK_KONSTRUKCJA_ZGRZEWANA_NA_TROJKATACH_SKLADANYCH.pdf"
+    },
+    "zgrzewana-trojkaty-wz-dlugi.webp": {
+      "type": "Zgrzewana na trójkątach składanych – wschód–zachód",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/23_KK_KONSTRUKCJA_ZGRZEWANA_NA_TROJKATACH_SKLADANYCH_WZ_HD.pdf"
+    },
+    "zgrzewana-trojkaty-wz-krotki.webp": {
+      "type": "Zgrzewana na trójkątach składanych – wschód–zachód",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/24_KK_KONSTRUKCJA_ZGRZEWANA_NA_TROJKATACH_SKLADANYCH_WZ_HK.pdf"
+    },
+    "zgrzewana-uchwyty-dlugi.webp": {
+      "type": "Zgrzewana na uchwytach",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/14_KK_KONSTRUKCJA_ZGRZEWANA_NA_UCHWYTACH_MONTAZ_DLUGI_BOK_MODULU.pdf"
+    },
+    "zgrzewana-uchwyty-krotki.webp": {
+      "type": "Zgrzewana na uchwytach",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/15_KK_KONSTRUKCJA_ZGRZEWANA_NA_UCHWYTACH_MONTAZ_KROTKI_BOK_MODULU.pdf"
+    },
+    "zgrzewana-uchwyty-wz-dlugi.webp": {
+      "type": "Zgrzewana na uchwytach – wschód–zachód",
+      "angle": "15",
+      "orientation": "Długi bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/26_KK_KONSTRUKCJA_ZGRZEWANA_NA_UCHWYTACH_WZ%20_HD.pdf"
+    },
+    "zgrzewana-uchwyty-wz-krotki.webp": {
+      "type": "Zgrzewana na uchwytach – wschód–zachód",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/27_KK_KONSTRUKCJA_ZGRZEWANA_NA_UCHWYTACH_WZ%20_HK.pdf"
+    },
+    "zgrzewana-profile.webp": {
+      "type": "Zgrzewana na profilach",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo (długi bok)",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/13_KK_KONSTRUKCJA_ZGRZEWANA_NA_PROFILACH.pdf"
+    },
+    "mostki-trojkaty.webp": {
+      "type": "Na mostkach trapezowych i trójkątach składanych",
+      "angle": "15",
+      "orientation": "Krótki bok",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DP/28_KK_KONSTRUKCJA_NA_MOSTKACH_TROJKATY_SKLADANE.pdf"
+    },
+    "profile-trojkaty.webp": {
+      "type": "Na profilach i trójkątach składanych",
+      "angle": "15–35",
+      "orientation": "Pionowo",
+      "source": "https://www.targikielce.pl/storage/file/core_files/2024/1/31/8f0c6d6d6bce4b612db422add18a3ea8/KENO-KATALOG-KONSTRUKCJI.pdf#page=47",
+      "note": "Przykładowy układ profili i trójkątów. Karta nie potwierdza, że wsporniki są składane."
+    },
+    "dachowka.webp": {
+      "type": "Dachówka ceramiczna lub betonowa",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DS/01_KK_KONSTRUKCJA_NA_DACH_POKRYTY_DACHOWKA_CERAMICZNA.pdf"
+    },
+    "blachodachowka.webp": {
+      "type": "Blachodachówka",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DS/02_KK_KONSTRUKCJA_NA_DACH_POKRYTY_BLACHODACHOWKA.pdf"
+    },
+    "blacha-trapezowa.webp": {
+      "type": "Blacha trapezowa",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DS/05_KK_KONSTRUKCJA_NA_DACH_POKRYTY_BLACHA_TRAPEZOWA.pdf"
+    },
+    "blacha-rabek.webp": {
+      "type": "Blacha na rąbek stojący",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DS/04_KK_KONSTRUKCJA_NA_DACH_POKRYTY_BLACHA_NA_RABEK.pdf"
+    },
+    "papa.webp": {
+      "type": "Papa",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/DS/03_KK_KONSTRUKCJA_NA_DACH_POKRYTY_PAPA.pdf"
+    },
+    "gont-bitumiczny.webp": {
+      "type": "Gont bitumiczny",
+      "angle": "Zgodnie z nachyleniem dachu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://energy5.pl/wp-content/uploads/2024/08/Katalog-Energy5_2024.pdf#page=16"
+    },
+    "grunt-wbijana.webp": {
+      "type": "Wbijana",
+      "angle": "20–30",
+      "orientation": "Pionowo",
+      "source": "https://bisonenergy.pl/app/uploads/System-montazowy-Corab-WS026-karta-katalogowa-PDF.pdf#page=2"
+    },
+    "grunt-beton.webp": {
+      "type": "Na fundamentach betonowych",
+      "angle": "Zależny od projektu",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://www.targikielce.pl/storage/file/core_files/2024/1/31/2cde44e28a748976fa8000594002f67c/Katalog-konstrukcji-K500-compressed-compressed.pdf#page=19",
+      "note": "Kąt nachylenia dobierany do konkretnego systemu i projektu; karta nie podaje wartości."
+    },
+    "grunt-pale-srubowe.webp": {
+      "type": "Na palach śrubowych",
+      "angle": "20–30",
+      "orientation": "Pionowo",
+      "source": "https://bisonenergy.pl/app/uploads/System-montazowy-Corab-WS026-karta-katalogowa-PDF.pdf#page=2"
+    },
+    "carport-jednospadowy.webp": {
+      "type": "Jednospadowy",
+      "angle": "10",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/CP/01_KK_CAR_1ST.pdf"
+    },
+    "carport-dwuspadowy.webp": {
+      "type": "Dwuspadowy",
+      "angle": "10",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://enzeit.com/produkt/carport-fotowoltaiczny-wschod-zachod/"
+    },
+    "elewacyjna.webp": {
+      "type": "Elewacyjna (fasadowa)",
+      "angle": "90",
+      "orientation": "Pionowo (długi bok)",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/INNE/01_KK_ELEWACJA_UCHWYTY_PION.pdf"
+    },
+    "balustradowa.webp": {
+      "type": "Balustradowa",
+      "angle": "75",
+      "orientation": "Poziomo (długi bok)",
+      "source": "https://el-sun.pl/Katalog/INSTRUKCJE/INNE/02_KK_BALKON_HAK_TROJKAT_POZIOM.pdf"
+    },
+    "tracker-jednoosiowy.webp": {
+      "type": "Nadążna jednoosiowa (tracker)",
+      "angle": "±60 (zakres obrotu)",
+      "orientation": "Pionowo",
+      "source": "https://cdn.enfsolar.com/z/pp/2025/10/00y4l0ztyg9t9d/solar-tracker-system.pdf#page=2"
+    },
+    "tracker-dwuosiowy.webp": {
+      "type": "Nadążna dwuosiowa (tracker)",
+      "angle": "Zmienny (2 osie)",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://www.allearthrenewables.com/wp-content/uploads/2023/08/AER_SolarTracker_InfoSheet_081023.pdf#page=1",
+      "note": "Kąt zmienia się w czasie, zależnie od położenia Słońca i ograniczeń napędu."
+    },
+    "agro-pv.webp": {
+      "type": "Agrofotowoltaiczna (Agro-PV)",
+      "angle": "10 lub 90",
+      "orientation": "Pionowo / poziomo",
+      "source": "https://corab.pl/media/downloadable_files/4275/Corab%20System%20NATURE%20Karta%20PL.pdf",
+      "note": "Przykłady: 10° — konstrukcja podwyższona (pionowo); 90° — konstrukcja pionowa (pionowo lub poziomo)."
+    }
+  }
+}
