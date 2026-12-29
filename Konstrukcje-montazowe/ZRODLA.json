@@ -1,5 +1,5 @@
 {
-  "description": "Źródła przykładowych parametrów katalogowych konstrukcji montażowych. Wartości nie są uniwersalnym dopuszczeniem projektowym. Ilustracje z tych źródeł usunięto z gałęzi main; pozostawiono cztery ilustracje z dostarczonych przez użytkownika kart PDF.",
+  "description": "Źródła przykładowych parametrów katalogowych konstrukcji montażowych. Wartości nie są uniwersalnym dopuszczeniem projektowym. Podglądy pochodzą wyłącznie z kart PDF dostarczonych przez użytkownika; poprzednie ilustracje internetowe usunięto z gałęzi main.",
   "sources": {
     "balastowa-uchwyty-dlugi.webp": {
       "type": "Balastowa na uchwytach",
@@ -221,6 +221,16 @@
       "source": "https://corab.pl/media/downloadable_files/4275/Corab%20System%20NATURE%20Karta%20PL.pdf",
       "note": "Przykłady: 10° — konstrukcja podwyższona (pionowo); 90° — konstrukcja pionowa (pionowo lub poziomo).",
       "previewRemoved": true
+    }
+  },
+  "userProvidedPreviews": {
+    "elewacyjna-fasadowa-dlugi-bok.webp": {
+      "source": "01_KK_ELEWACJA_UCHWYTY_PION.pdf",
+      "type": "Elewacyjna (fasadowa)",
+      "angle": "90",
+      "orientation": "Pionowo (długi bok)",
+      "width": 3186,
+      "height": 2641
     }
   }
 }
