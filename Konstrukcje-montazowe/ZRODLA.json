@@ -231,6 +231,14 @@
       "orientation": "Pionowo (długi bok)",
       "width": 3186,
       "height": 2641
+    },
+    "balustradowa-dlugi-bok.webp": {
+      "source": "02_KK_BALKON_HAK_TROJKAT_POZIOM.pdf",
+      "type": "Balustradowa",
+      "angle": "75",
+      "orientation": "Poziomo (długi bok)",
+      "width": 3536,
+      "height": 2510
     }
   }
 }
